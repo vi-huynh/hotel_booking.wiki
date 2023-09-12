@@ -1,4 +1,4 @@
-
+1. Check Privacy violation 
 $ docker compose exec web bin/packs check packs/hotel_catalog
 ```
 packs/hotel_catalog/app/controllers/hotel_catalogs_controller.rb:7:39
@@ -33,3 +33,5 @@ To receive help interpreting or resolving this error message, see: https://githu
 
 There were stale violations found, please run `packwerk update-todo`
 ```
+
+2. Solving 
